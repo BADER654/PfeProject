@@ -1,0 +1,57 @@
+# Root gitignore for PFE Project
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Environment variables (CRITICAL - keep this!)
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.pid
+*.seed
+*.pid.lock
+
+# Docker
+.dockerignore
+
+# Uploads (contains user-generated content)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Misc
+*.pem
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
